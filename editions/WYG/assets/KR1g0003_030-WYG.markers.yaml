@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR1g0003/WYG/v1/markers/30
+seq: 30
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR1g0003_WYG_030-front01}
+  - {type: 'kr:newline', offset: 1, content: '
+
+      ', id: KR1g0003_WYG_030-bkkkrnewl1}
+  back: []
+hash: sha256:2eca958c454624f97582c3d8e8809f46f927e72d9863c8981c5684a5455823e4

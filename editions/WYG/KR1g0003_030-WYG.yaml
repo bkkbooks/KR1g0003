@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1g0003/WYG/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二
+  hash: sha256:084b42f6e95e4e6545e236975ade8e205383fefe1021c9d793f758c21f9377dc
+metadata:
+  title: 經典釋文
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-10 22:51:01.982526'
+  source:
+    repository: kanripo
+    path: KR1g0003/KR1g0003_030.txt
+hash: sha256:c79b93bab2f1e83c8191646e3f9c17e02fcfd287b5315b302ec4cb7afc4e9355
