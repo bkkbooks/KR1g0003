@@ -6109,6 +6109,7 @@ markers:
   - {type: punctuation, offset: 10949, content: /, id: KR1g0003_WYG_006-bkkpn4217}
   - {type: punctuation, offset: 10950, content: ), id: KR1g0003_WYG_006-bkkpn4218}
   - {type: punctuation, offset: 10951, content: (, id: KR1g0003_WYG_006-bkkpn4219}
+  - {type: 'voice:problem', offset: 10951, length: 12, id: KR1g0003_WYG_006-bkkvprob1, source: parens, bucket: front, code: expected-close, message: 'expected '')'' after ''('' at offset 10951, got ''('' at offset 10963'}
   - {type: line-break, offset: 10954, content: '', id: KR1g0003_WYG_006-39b04}
   - {type: punctuation, offset: 10956, content: /, id: KR1g0003_WYG_006-bkkpn4220}
   - {type: punctuation, offset: 10961, content: ), id: KR1g0003_WYG_006-bkkpn4221}
@@ -9141,6 +9142,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR1g0003_WYG_006-50b08}
   - {type: indent, offset: 0, content: 　, id: KR1g0003_WYG_006-bkkind13}
   - {type: line-break, offset: 0, content: '', id: KR1g0003_WYG_006-50b09}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR1g0003_WYG_006-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: paragraph-break, offset: 6, content: '
 
 
@@ -9159,4 +9161,4 @@ markers:
 
       ', id: KR1g0003_WYG_006-bkkkrnewl17}
   back: []
-hash: sha256:ffa5e193b6bf12621c62af813466ca7025ec3a0681cba7c8cb4edcae6d3dbadb
+hash: sha256:10f0dfe07603d180732d57cf93293b954130817bdfa3fb9c57d3fcb898cb733b

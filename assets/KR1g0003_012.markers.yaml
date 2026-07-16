@@ -3014,6 +3014,7 @@ markers:
   - {type: page-break, offset: 4473, content: '', id: KR1g0003_WYG_012-10b, image: WYG0182/WYG0182-0595b.png}
   - {type: punctuation, offset: 4478, content: /, id: KR1g0003_krp_012-bkkpn1824}
   - {type: punctuation, offset: 4483, content: ), id: KR1g0003_krp_012-bkkpn1825}
+  - {type: 'voice:problem', offset: 4483, length: 0, id: KR1g0003_bkk_012-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 4483 with no matching '('}
   - {type: punctuation, offset: 4485, content: (, id: KR1g0003_krp_012-bkkpn1826}
   - {type: punctuation, offset: 4486, content: /, id: KR1g0003_krp_012-bkkpn1827}
   - {type: punctuation, offset: 4487, content: ), id: KR1g0003_krp_012-bkkpn1828}
@@ -11583,4 +11584,4 @@ markers:
 
       ', id: KR1g0003_krp_012-bkkkrnewl653}
   back: []
-hash: sha256:bcb03cc830c5b56bdce746bd2070f20e0f12cc9d08bf2fff5083c48ef23577ea
+hash: sha256:163a8043a9bd8cbe04428d2c4cb46bb1ff853bf18d1b2644d034580bd1e78ff3

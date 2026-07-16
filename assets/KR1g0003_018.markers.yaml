@@ -167,6 +167,7 @@ markers:
   - {type: punctuation, offset: 246, content: /, id: KR1g0003_krp_018-bkkpn96}
   - {type: punctuation, offset: 247, content: ), id: KR1g0003_krp_018-bkkpn97}
   - {type: punctuation, offset: 249, content: (, id: KR1g0003_krp_018-bkkpn98}
+  - {type: 'voice:problem', offset: 249, length: 4, id: KR1g0003_bkk_018-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 249, got ''('' at offset 253'}
   - {type: 'kr:non-cjk', offset: 252, content: '[', id: KR1g0003_krp_018-bkkkrnonc1}
   - {type: variant, offset: 252, length: 3, content: 孑焉正, SBCK: 􅐐}
   - {type: 'kr:non-cjk', offset: 253, content: '*', id: KR1g0003_krp_018-bkkkrnonc2}
@@ -10170,4 +10171,4 @@ markers:
 
       ', id: KR1g0003_krp_018-bkkkrnewl612}
   back: []
-hash: sha256:ee1df191fe6c90ba26756421f74107d7aee0cb6c045784ee7c0e631200f88da1
+hash: sha256:dfe5f6487c7eb854918a9cd9005649128cec7ff90e5d8c9a699dafd306309726
